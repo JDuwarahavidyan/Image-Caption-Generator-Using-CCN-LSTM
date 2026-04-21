@@ -241,9 +241,9 @@ This project demonstrates the effectiveness of deep learning in bridging compute
 
 **Team Members:**
 
+- Duwarahavidyan J. (EG/2020/3919)
 - Bandara W.M.T.H. (EG/2020/3849)
 - Dissanayake T.D. (EG/2020/3917)
-- Duwarahavidyan J. (EG/2020/3919)
 - Fernando S.A.D.S. (EG/2020/3929)
 
 **Module:** EE8210 - Intelligent Systems Design  
